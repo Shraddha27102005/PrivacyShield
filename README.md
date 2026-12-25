@@ -1,4 +1,4 @@
-# PrivacyShield — One-day MVP
+# PrivacyShield — MVP
 
 PrivacyShield scans searchable PDF and TXT files for common PII patterns, reports masked findings and risk, stores scan summaries in MySQL, and creates redacted downloads.
 
